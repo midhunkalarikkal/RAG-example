@@ -1,0 +1,17 @@
+Python programmin introduction
+    
+    ### PYTHON PROGRAMMING INTRODUCTION
+
+Python is a high-level, interpreted programming language known for its simplicity and readability. It is widely used in various domains such as web development, data science, artificial intelligence, automation, and scripting. Python allows developers to write clean and efficient code with fewer lines compared to other programming languages, making it beginner-friendly as well as powerful for advanced applications.
+
+1. Features of Python
+   - Easy to learn and readable syntax
+   - Interpreted language (no need for compilation)
+   - Dynamically typed (no need to declare variable types)
+   - Extensive standard library support
+   - Cross-platform compatibility (Windows, Linux, Mac)
+   - Supports multiple programming paradigms (OOP, functional, procedural)
+   - Large community and ecosystem
+   - Integration with other languages (C, C++, Java)
+
+    
